@@ -22,7 +22,7 @@ jobs:
       - name: Install dependencies
         run: uv sync --group test
       - name: Run benchmarks
-        uses: CodSpeedHQ/action@373d6868929f444bc08d901fd0eb0ad52a8875ea # v5
+        uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5
         with:
           mode: simulation
           token: ${{ secrets.CODSPEED_TOKEN }}
